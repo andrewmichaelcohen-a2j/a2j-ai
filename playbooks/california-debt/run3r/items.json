@@ -565,7 +565,8 @@
           "Dec 1: Section 685.010 interest is 5 percent, not 10, for many personal-debt judgments entered or renewed on or after Jan 1, 2023. The plugin summary of this section was wrong; the answer follows the leginfo text saved in sources/.",
           "Dec 1: Source text pulled from leginfo through Andy's Chrome on Dec 1 and fingerprint-checked against the page. Section 585 has two versions (one repealed Jan 1, 2027).",
           "Dec 1: Needs two agreeing clean Checker runs (run3o, run3p). Until then label stays Not yet checked.",
-          "Dec 1 (run3o and run3p both): Checker flagged (1) the 703.010(b) foreclosure sentence as overbroad (the statute carves out liens created under the enforcement division and attachment liens), and (2) the 685.010 5 percent text for omitting that the rate and dollar caps apply to the principal amount, that 'debtor' means a natural person, that 'due or owing' excludes tort/fraud debts and employee judgments, and that the credit card must be as defined in Civil Code 1747.02(a). run3q removes the 703.010(b) sentence (foreclosure judgments moved to applies_when) and adds the 685.010 qualifiers. Needs two agreeing clean runs (run3q, run3r)."
+          "Dec 1 (run3o and run3p both): Checker flagged (1) the 703.010(b) foreclosure sentence as overbroad (the statute carves out liens created under the enforcement division and attachment liens), and (2) the 685.010 5 percent text for omitting that the rate and dollar caps apply to the principal amount, that 'debtor' means a natural person, that 'due or owing' excludes tort/fraud debts and employee judgments, and that the credit card must be as defined in Civil Code 1747.02(a). run3q removes the 703.010(b) sentence (foreclosure judgments moved to applies_when) and adds the 685.010 qualifiers. Needs two agreeing clean runs (run3q, run3r).",
+          "Dec 1: run3q and run3r both clean (31 of 31 and 28 of 28 claims supported, 0 flags). D-16 is Source-read on this wording. Andy (attorney) confirmed that inability to pay is not a reason to skip responding. Scope question still open: wage garnishment, exempt property, judgment renewal, fees and bankruptcy are after-judgment topics; see sessions/2026-12-01.md."
         ],
         "reviewer_note": "Pair with D-04 (the 30-day count) and D-12 (undoing a default). Decide whether a bankruptcy pointer belongs here or in a later slice.",
         "note": "Run 3q: D-16 revised after run3o/run3p flags. Rule statements only in answer."
@@ -576,7 +577,7 @@
         "If you cannot pay, go to your court's self-help center or a legal aid office now to ask about your options."
       ],
       "claims_needing_a_source": [
-        "Not being able to pay is not a reason to skip responding (an inference from Section 585; an attorney should confirm).",
+        "Not being able to pay is not a reason to skip responding. Confirmed by Andy (attorney) on Dec 1, 2026; not yet reviewed by a second attorney.",
         "A default judgment is entered without a hearing (the clerk enters it on written application; confirm against the rules of court).",
         "Some income and property cannot be collected on. Which ones, and how much, is not stated here."
       ],

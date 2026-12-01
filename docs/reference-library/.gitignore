@@ -1,0 +1,3 @@
+# Keep copyrighted PDFs on this computer only. They are not committed to the public repo.
+*.pdf
+!.gitignore
