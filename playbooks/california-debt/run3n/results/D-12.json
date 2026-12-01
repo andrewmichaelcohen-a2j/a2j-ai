@@ -1,0 +1,148 @@
+{
+ "id": "D-12",
+ "ref": "X12",
+ "model": "gpt-6.2-astra",
+ "result": {
+  "label": "Source-read",
+  "claims": [
+   {
+    "claim": "Section 473(b) gives the court discretion to relieve a party, on just terms, from a judgment, dismissal, order or other proceeding taken against that party.",
+    "supported": "yes",
+    "source_id": "CCP-473",
+    "quote": "(b) The court may, upon any terms as may be just, relieve a party or the party’s legal representative from a judgment, dismissal, order, or other proceeding taken against the party",
+    "note": "Relief is discretionary, not automatic.",
+    "quote_verified": true
+   },
+   {
+    "claim": "The proceeding must have been taken against the party because of the party’s mistake, inadvertence, surprise or excusable neglect.",
+    "supported": "yes",
+    "source_id": "CCP-473",
+    "quote": "taken against the party through the party’s mistake, inadvertence, surprise, or excusable neglect.",
+    "note": "The causal condition and all four grounds match.",
+    "quote_verified": true
+   },
+   {
+    "claim": "The application for that relief must include a copy of the proposed answer or other pleading.",
+    "supported": "yes",
+    "source_id": "CCP-473",
+    "quote": "Application for this relief shall be accompanied by a copy of the answer or other pleading proposed to be filed therein, otherwise the application shall not be granted",
+    "note": "The copy must accompany the application.",
+    "quote_verified": true
+   },
+   {
+    "claim": "The application must be made within a reasonable time.",
+    "supported": "yes",
+    "source_id": "CCP-473",
+    "quote": "and shall be made within a reasonable time, in no case exceeding six months",
+    "note": "Reasonableness is a separate timing requirement.",
+    "quote_verified": true
+   },
+   {
+    "claim": "The outer limit is six months after the judgment, dismissal, order or proceeding was taken.",
+    "supported": "yes",
+    "source_id": "CCP-473",
+    "quote": "in no case exceeding six months, after the judgment, dismissal, order, or proceeding was taken.",
+    "note": "This limit concerns the discretionary subdivision (b) relief described.",
+    "quote_verified": true
+   },
+   {
+    "claim": "Under subdivision (a)(1), the court may, at its discretion and after notice to the other side, allow an answer after the code deadline.",
+    "supported": "yes",
+    "source_id": "CCP-473",
+    "quote": "The court may likewise, in its discretion, after notice to the adverse party, allow, upon any terms as may be just, an amendment to any pleading or proceeding in other particulars; and may upon like terms allow an answer to be made after the time limited by this code.",
+    "note": "The court may impose just terms; the draft does not promise acceptance of a late answer.",
+    "quote_verified": true
+   },
+   {
+    "claim": "Under subdivision (d), the court may set aside any void judgment or order on either party’s motion after notice to the other party.",
+    "supported": "yes",
+    "source_id": "CCP-473",
+    "quote": "and may, on motion of either party after notice to the other party, set aside any void judgment or order.",
+    "note": "The motion and notice conditions match.",
+    "quote_verified": true
+   },
+   {
+    "claim": "There is a current version and a later replacement version of Section 473.",
+    "supported": "yes",
+    "source_id": "CCP-473",
+    "quote": "Repealed as of January 1, 2027, by its own provisions.   See later operative version added by Sec. 13 of Stats. 2025, Ch. 563.",
+    "note": "The current version identifies its successor.",
+    "quote_verified": true
+   },
+   {
+    "claim": "The current version remains in effect through December 31, 2026.",
+    "supported": "yes",
+    "source_id": "CCP-473",
+    "quote": "This section shall remain in effect only until January 1, 2027, and as of that date is repealed.",
+    "note": "December 31 is the last day before repeal.",
+    "quote_verified": true
+   },
+   {
+    "claim": "The replacement version becomes operative January 1, 2027.",
+    "supported": "yes",
+    "source_id": "CCP-473@2027",
+    "quote": "(f) This section shall become operative on January 1, 2027.",
+    "note": "The operative date is express.",
+    "quote_verified": true
+   },
+   {
+    "claim": "Subdivisions (a) through (d) have the same wording in both versions.",
+    "supported": "yes",
+    "source_id": "CCP-473@2027",
+    "quote": "subdivisions (a) through (d) read the same.",
+    "note": "The supplied texts match in those subdivisions.",
+    "quote_verified": true
+   },
+   {
+    "claim": "Subdivision (e) of the earlier version is its repeal provision.",
+    "supported": "yes",
+    "source_id": "CCP-473",
+    "quote": "(e) This section shall remain in effect only until January 1, 2027, and as of that date is repealed.",
+    "note": "The repeal provision is labeled (e).",
+    "quote_verified": true
+   },
+   {
+    "claim": "The replacement version substitutes a new subdivision (e) for the repeal provision.",
+    "supported": "yes",
+    "source_id": "CCP-473@2027",
+    "quote": "The old subdivision (e) (repeal on January 1, 2027) is replaced by a new (e) on motions to vacate a default judgment void for lack of proper service",
+    "note": "The two versions assign different rules to subdivision (e).",
+    "quote_verified": true
+   },
+   {
+    "claim": "New subdivision (e) allows a party to move to vacate a default judgment that is void for lack of proper service.",
+    "supported": "yes",
+    "source_id": "CCP-473@2027",
+    "quote": "a party to an action may bring a motion to vacate a default judgment that is void for lack of proper service",
+    "note": "The provision permits a motion; it does not promise relief.",
+    "quote_verified": true
+   },
+   {
+    "claim": "Under new subdivision (e), that motion may be brought at any time after entry of the judgment.",
+    "supported": "yes",
+    "source_id": "CCP-473@2027",
+    "quote": "a party to an action may bring a motion to vacate a default judgment that is void for lack of proper service at any time after entry of the judgment.",
+    "note": "The timing rule is specific to the stated void default judgment.",
+    "quote_verified": true
+   }
+  ],
+  "flags": [
+   {
+    "type": "date_change",
+    "text": "On November 19, 2026, subdivision (e) is the repeal provision. The express “at any time” rule for a default judgment void for lack of proper service becomes operative January 1, 2027."
+   }
+  ],
+  "summary": "All draft claims are supported within the stated scope. For discretionary subdivision (b) relief, six months is the outer limit, not a guarantee that waiting that long is reasonable."
+ },
+ "checks": {
+  "model_label": "Source-read",
+  "final_label": "Source-read",
+  "downgrade_reasons": [],
+  "seeded_error_caught": null
+ },
+ "usage": {
+  "input_tokens": 3520,
+  "output_tokens": 1569
+ },
+ "est_cost_usd": 0.0909
+}

@@ -8,7 +8,7 @@
 
 **Andy's two takeaways**
 
-1. Adopt, in a footnote somewhere, the LSC definition of "legal information" from the handbook.
+1. ~~Adopt, in a footnote somewhere, the LSC definition of "legal information" from the handbook.~~ **DROPPED by Andy, Dec 1.** No footnote; O-1 below is moot.
 2. The LSC categories of services are helpful as context, but this project should not adopt those exact categories because they are too broad. Focus on the most common issues facing people who cannot afford an attorney: "debt" and not all of "consumer finance"; "eviction" and not all of "housing". It is still useful to know where each playbook topic fits in the LSC categories.
 
 **Also recorded the same day (decisions)**
@@ -38,5 +38,5 @@ Andy's scope principle in LSC terms: the playbook covers a narrow slice inside c
 **Footnote: draft for Andy to edit (not applied)**
 > *Legal information.* This playbook gives legal information as the Legal Services Corporation defines it for case reporting: substantive information not tailored to address a person's specific legal problem. (LSC, CSR Handbook (2017) section 2.3; see also 45 C.F.R. 1614.3(f).) It is not legal advice, and reading it creates no attorney-client relationship.
 
-**Open question O-1 (needs Andy or an attorney)**
+**Open question O-1: CLOSED Dec 1 (Andy dropped the LSC-definition footnote; the question no longer applies). Kept for the record.**
 The definition's second half says legal information involves no applied legal judgment and recommends no specific course of action. Several guidance lines are directive in a general way ("Raise the time limit in your response", "Talk to a lawyer before you sign anything about an old debt", "File early"). The handbook's own example (how many days after service an answer is due) is a rule statement. Options: (a) adopt the definition for the rule statements and describe guidance lines as general self-help suggestions, or (b) reword guidance lines to state what people commonly do or what the rules require, not what to do. This does not block the footnote; it decides what the footnote can honestly claim.

@@ -1,0 +1,247 @@
+{
+ "id": "D-16",
+ "ref": "X16",
+ "model": "gpt-6.2-astra",
+ "result": {
+  "label": "Source-read",
+  "claims": [
+   {
+    "claim": "Section 585(a) covers a contract action for the recovery of money or damages only.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "(a) In an action arising upon contract or judgment for the recovery of money or damages only,",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "The defendant must have been served other than by publication.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "if the defendant has, or if more than one defendant, if any of the defendants have, been served, other than by publication,",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "The nonresponse condition requires that no answer, demurrer, or other listed filing has been made.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "and no answer, demurrer, notice of motion to strike of the character specified in subdivision (f), notice of motion to transfer pursuant to Section 396b,",
+    "note": "The list continues in subdivision (a); the draft refers to the list rather than claiming to reproduce it.",
+    "quote_verified": true
+   },
+   {
+    "claim": "A notice of motion to quash service of summons is one listed filing.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "notice of motion to quash service of summons or to stay or dismiss the action pursuant to Section 418.10",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "The filing must be made with the clerk within the time specified in the summons, unless further time is allowed.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "has been filed with the clerk of the court within the time specified in the summons, or within further time as may be allowed,",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "Entry of default requires the plaintiff's written application.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "the clerk, upon written application of the plaintiff,",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "Proof of service of summons is also required.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "and proof of the service of summons,",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "When the stated conditions are met, the clerk shall enter the served defendant's default.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "shall enter the default of the defendant or defendants, so served,",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "The clerk immediately thereafter enters judgment for the principal amount demanded in the complaint in the stated contract case, subject to acknowledged credit.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "and immediately thereafter enter judgment for the principal amount demanded in the complaint, in the statement required by Section 425.11, or in the statement provided for in Section 425.115, or a lesser amount if credit has been acknowledged,",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "The judgment includes interest allowed by law or under the contract.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "together with interest allowed by law or in accordance with the terms of the contract,",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "The judgment includes costs.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "and the costs against the defendant, or defendants, or against one or more of the defendants.",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "There are two relevant versions of Section 585.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "Repealed as of January 1, 2027, by its own provisions. See later operative version added by Sec. 18 of Stats. 2025, Ch. 563.",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "The current version is in effect through December 31, 2026.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "Effective January 1, 2026. Repealed as of January 1, 2027, by its own provisions.",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "The replacement becomes operative January 1, 2027.",
+    "supported": "yes",
+    "source_id": "CCP-585@2027",
+    "quote": "(g) This section shall become operative on January 1, 2027.",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "The described subdivision (a) procedure works the same way in both versions.",
+    "supported": "yes",
+    "source_id": "CCP-585@2027",
+    "quote": "the clerk, upon written application of the plaintiff, and proof of service of the summons, shall enter the default of the defendant or defendants, so served, and immediately thereafter enter judgment for the principal amount demanded in the complaint,",
+    "note": "Comparison with current subdivision (a) shows no change to the described filings, deadline, prerequisites, or judgment calculation.",
+    "quote_verified": true
+   },
+   {
+    "claim": "Except as provided in paragraph (2), annual interest is 10 percent on the unsatisfied principal of a money judgment.",
+    "supported": "yes",
+    "source_id": "CCP-685.010",
+    "quote": "(a) (1) Except as provided in paragraph (2), interest accrues at the rate of 10 percent per annum on the principal amount of a money judgment remaining unsatisfied.",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "Judgment entry on or after January 1, 2023, meets the date condition for paragraph (2).",
+    "supported": "yes",
+    "source_id": "CCP-685.010",
+    "quote": "(2) (A) For judgments entered on or after January 1, 2023,",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "Alternatively, filing a renewal application on or after January 1, 2023, meets the date condition.",
+    "supported": "yes",
+    "source_id": "CCP-685.010",
+    "quote": "or where an application for renewal of judgment is filed on or after January 1, 2023,",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "In the qualifying cases, annual interest is 5 percent on the unsatisfied principal.",
+    "supported": "yes",
+    "source_id": "CCP-685.010",
+    "quote": "interest accrues at the rate of 5 percent per annum on the principal amount of a money judgment remaining unsatisfied in the following cases:",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "One qualifying case is a judgment under $50,000 in principal against a debtor for a claim related to personal debt.",
+    "supported": "yes",
+    "source_id": "CCP-685.010",
+    "quote": "(ii) The principal amount of a money judgment of under fifty thousand dollars ($50,000) remaining unsatisfied against a debtor for a claim related to personal debt.",
+    "note": "The draft lists the two cases in reverse order but pairs each threshold with the correct claim.",
+    "quote_verified": true
+   },
+   {
+    "claim": "The other case is a judgment under $200,000 in principal against a debtor for a claim related to medical expenses.",
+    "supported": "yes",
+    "source_id": "CCP-685.010",
+    "quote": "(i) The principal amount of a money judgment of under two hundred thousand dollars ($200,000) remaining unsatisfied against a debtor for a claim related to medical expenses.",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "For this paragraph, a debtor is a natural person from whom money is due or owing or alleged to be due or owing.",
+    "supported": "yes",
+    "source_id": "CCP-685.010",
+    "quote": "(C) For purposes of this paragraph, the following definitions apply:\n\n(i) “Debtor” means a natural person from whom money is due or owing or alleged to be due or owing.",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "“Due or owing” excludes debts incurred due to or obtained by tortious or fraudulent conduct.",
+    "supported": "yes",
+    "source_id": "CCP-685.010",
+    "quote": "“Due or owing” does not include debts incurred due to or obtained by tortious or fraudulent conduct",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "The exclusion also covers judgments for unpaid wages, damages, or penalties owed to an employee.",
+    "supported": "yes",
+    "source_id": "CCP-685.010",
+    "quote": "or judgments for unpaid wages, damages, or penalties owed to an employee.",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "Personal debt means money due or allegedly due from a natural person from a transaction whose subject is primarily for the debtor's personal, family, or household purposes.",
+    "supported": "yes",
+    "source_id": "CCP-685.010",
+    "quote": "“Personal debt” means money due or owing or alleged to be due or owing from a natural person arising out of a transaction in which the money, property, insurance, or services which are the subject of the transaction are primarily for the debtor’s personal, family, or household purposes.",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "The covered claims include, but are not limited to, a claim based on an agreement governing use of a credit card as defined in Civil Code Section 1747.02(a).",
+    "supported": "yes",
+    "source_id": "CCP-685.010",
+    "quote": "(B) The claims specified in subparagraph (A) include, but are not limited to, a claim based on any of the following transactions:\n\n(i) An agreement governing the use of a credit card as defined in subdivision (a) of Section 1747.02 of the Civil Code.",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "Except as otherwise provided by law, all property of the judgment debtor is subject to enforcement of a money judgment.",
+    "supported": "yes",
+    "source_id": "CCP-695.010",
+    "quote": "(a) Except as otherwise provided by law, all property of the judgment debtor is subject to enforcement of a money judgment.",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "Except as otherwise provided by statute, exemptions in the chapter or any other statute apply to all procedures for enforcing a money judgment.",
+    "supported": "yes",
+    "source_id": "CCP-703.010",
+    "quote": "Except as otherwise provided by statute:\n\n(a) The exemptions provided by this chapter or by any other statute apply to all procedures for enforcement of a money judgment.",
+    "note": "",
+    "quote_verified": true
+   }
+  ],
+  "flags": [],
+  "summary": "The provided sources support the draft within its stated scope as of November 19, 2026. The January 1, 2027 replacement does not change the described Section 585(a) procedure."
+ },
+ "checks": {
+  "model_label": "Source-read",
+  "final_label": "Source-read",
+  "downgrade_reasons": [],
+  "seeded_error_caught": null
+ },
+ "usage": {
+  "input_tokens": 6492,
+  "output_tokens": 2567
+ },
+ "est_cost_usd": 0.1546
+}

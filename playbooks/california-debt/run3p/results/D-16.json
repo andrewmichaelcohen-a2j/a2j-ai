@@ -1,0 +1,216 @@
+{
+ "id": "D-16",
+ "ref": "X16",
+ "model": "gpt-6.2-astra",
+ "result": {
+  "label": "Not yet checked",
+  "claims": [
+   {
+    "claim": "Section 585(a) covers a contract action for money or damages only.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "(a) In an action arising upon contract or judgment for the recovery of money or damages only,",
+    "note": "The draft addresses the contract branch.",
+    "quote_verified": true
+   },
+   {
+    "claim": "The defendant must have been served other than by publication.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "been served, other than by publication,",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "An answer, a demurrer, or another listed filing defeats the stated no-filing condition.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "and no answer, demurrer, notice of motion to strike of the character specified in subdivision (f), notice of motion to transfer pursuant to Section 396b,",
+    "note": "The draft refers to the statutory list, not to filings generally.",
+    "quote_verified": true
+   },
+   {
+    "claim": "A notice of motion to quash service of summons is a listed filing.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "notice of motion to quash service of summons or to stay or dismiss the action pursuant to Section 418.10",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "Filing is with the clerk within the time specified in the summons, or within further time allowed.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "filed with the clerk of the court within the time specified in the summons, or within further time as may be allowed",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "The plaintiff's written application and proof of service of summons are required for the clerk to enter default.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "the clerk, upon written application of the plaintiff, and proof of the service of summons, shall enter the default of the defendant or defendants, so served",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "When those conditions are met, the clerk must enter default and immediately thereafter enter judgment.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "shall enter the default of the defendant or defendants, so served, and immediately thereafter enter judgment",
+    "note": "This is the clerk procedure within the stated scope.",
+    "quote_verified": true
+   },
+   {
+    "claim": "The judgment includes the principal demanded in the complaint, or a lesser amount if credit has been acknowledged.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "the principal amount demanded in the complaint, in the statement required by Section 425.11, or in the statement provided for in Section 425.115, or a lesser amount if credit has been acknowledged",
+    "note": "The draft addresses the ordinary contract demand in the complaint.",
+    "quote_verified": true
+   },
+   {
+    "claim": "Judgment includes interest allowed by law or under the contract, and costs.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "together with interest allowed by law or in accordance with the terms of the contract, and the costs against the defendant",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "There are current and replacement versions of Section 585; the current version remains in effect through December 31, 2026.",
+    "supported": "yes",
+    "source_id": "CCP-585",
+    "quote": "Effective January 1, 2026. Repealed as of January 1, 2027, by its own provisions. See later operative version added by Sec. 18 of Stats. 2025, Ch. 563.",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "The replacement becomes operative on January 1, 2027.",
+    "supported": "yes",
+    "source_id": "CCP-585@2027",
+    "quote": "(g) This section shall become operative on January 1, 2027.",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "The described subdivision (a) procedure works the same way in both versions.",
+    "supported": "yes",
+    "source_id": "CCP-585@2027",
+    "quote": "the clerk, upon written application of the plaintiff, and proof of service of the summons, shall enter the default of the defendant or defendants, so served, and immediately thereafter enter judgment for the principal amount demanded in the complaint,",
+    "note": "Comparison with current subdivision (a) shows no material change to the conditions or judgment terms described.",
+    "quote_verified": true
+   },
+   {
+    "claim": "Except as provided in paragraph (2), interest is 10 percent per year on the remaining unsatisfied principal of a money judgment.",
+    "supported": "yes",
+    "source_id": "CCP-685.010",
+    "quote": "(a) (1) Except as provided in paragraph (2), interest accrues at the rate of 10 percent per annum on the principal amount of a money judgment remaining unsatisfied.",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "The lower-rate provision applies by date of judgment entry or date of filing a renewal application, in either case on or after January 1, 2023.",
+    "supported": "yes",
+    "source_id": "CCP-685.010",
+    "quote": "For judgments entered on or after January 1, 2023, or where an application for renewal of judgment is filed on or after January 1, 2023,",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "The lower rate is 5 percent per year on an unsatisfied money judgment.",
+    "supported": "partly",
+    "source_id": "CCP-685.010",
+    "quote": "interest accrues at the rate of 5 percent per annum on the principal amount of a money judgment remaining unsatisfied",
+    "note": "The draft gives the right rate but does not specify principal as its base in this paragraph.",
+    "quote_verified": true
+   },
+   {
+    "claim": "The personal-debt category requires an unsatisfied money judgment under $50,000 against a debtor.",
+    "supported": "partly",
+    "source_id": "CCP-685.010",
+    "quote": "(ii) The principal amount of a money judgment of under fifty thousand dollars ($50,000) remaining unsatisfied against a debtor for a claim related to personal debt.",
+    "note": "The cutoff is strict, as stated, but the statute specifies principal amount.",
+    "quote_verified": true
+   },
+   {
+    "claim": "The same lower rate applies to a medical-expense judgment under $200,000.",
+    "supported": "partly",
+    "source_id": "CCP-685.010",
+    "quote": "(i) The principal amount of a money judgment of under two hundred thousand dollars ($200,000) remaining unsatisfied against a debtor for a claim related to medical expenses.",
+    "note": "The principal-amount qualification and the requirement that judgment be against a statutory debtor also apply here.",
+    "quote_verified": true
+   },
+   {
+    "claim": "Personal debt is money due or allegedly due from a natural person for a transaction primarily for personal, family, or household purposes.",
+    "supported": "partly",
+    "source_id": "CCP-685.010",
+    "quote": "(iii) “Personal debt” means money due or owing or alleged to be due or owing from a natural person arising out of a transaction in which the money, property, insurance, or services which are the subject of the transaction are primarily for the debtor’s personal, family, or household purposes.",
+    "note": "The quoted definition uses the separately restricted term “due or owing.” A consumer contract does not by itself rule out debt obtained by fraudulent conduct.",
+    "quote_verified": true
+   },
+   {
+    "claim": "Covered claims include, but are not limited to, claims based on a credit-card agreement.",
+    "supported": "partly",
+    "source_id": "CCP-685.010",
+    "quote": "The claims specified in subparagraph (A) include, but are not limited to, a claim based on any of the following transactions:\n\n(i) An agreement governing the use of a credit card as defined in subdivision (a) of Section 1747.02 of the Civil Code.",
+    "note": "The source specifies a statutorily defined credit card.",
+    "quote_verified": true
+   },
+   {
+    "claim": "Except as otherwise provided by law, all property of the judgment debtor is subject to money-judgment enforcement.",
+    "supported": "yes",
+    "source_id": "CCP-695.010",
+    "quote": "(a) Except as otherwise provided by law, all property of the judgment debtor is subject to enforcement of a money judgment.",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "Except as otherwise provided by statute, exemptions under the chapter or any other statute apply to all money-judgment enforcement procedures.",
+    "supported": "yes",
+    "source_id": "CCP-703.010",
+    "quote": "Except as otherwise provided by statute:\n\n(a) The exemptions provided by this chapter or by any other statute apply to all procedures for enforcement of a money judgment.",
+    "note": "",
+    "quote_verified": true
+   },
+   {
+    "claim": "Exemptions do not apply to a judgment foreclosing a mortgage, deed of trust, or other lien or encumbrance on the property.",
+    "supported": "partly",
+    "source_id": "CCP-703.010",
+    "quote": "(b) The exemptions provided by this chapter or by any other statute do not apply if the judgment to be enforced is for the foreclosure of a mortgage, deed of trust, or other lien or encumbrance on the property other than a lien created pursuant to this division or pursuant to Title 6.5 (commencing with Section 481.010) (attachment).",
+    "note": "Subdivision (b) excludes two classes of liens from this rule. The opening statutory proviso also governs (b).",
+    "quote_verified": true
+   }
+  ],
+  "flags": [
+   {
+    "type": "gap",
+    "text": "The 5 percent rule uses principal amount for the rate base and dollar cutoffs. Both categories require a debtor, defined here as a natural person."
+   },
+   {
+    "type": "overbroad",
+    "text": "“Due or owing” excludes debts incurred due to or obtained by tortious or fraudulent conduct, as well as the listed employee judgments. The credit-card example is limited to the statutory definition."
+   },
+   {
+    "type": "error",
+    "text": "The affirmative foreclosure statement extends nonapplication of exemptions to liens that §703.010(b) expressly carves out: liens created under this division and Title 6.5 attachment liens."
+   },
+   {
+    "type": "harm_risk",
+    "text": "A reader could wrongly conclude that an attachment lien forecloses an exemption claim. On the separate risk of skipping a response, the draft accurately states that default can be followed immediately by clerk-entered judgment."
+   }
+  ],
+  "summary": "The default procedure is supported as of November 19, 2026, with no material 2027 change within scope. The lower-interest rule omits principal-amount and eligibility qualifications, and the foreclosure statement omits express lien exceptions."
+ },
+ "checks": {
+  "model_label": "Not yet checked",
+  "final_label": "Not yet checked",
+  "downgrade_reasons": [],
+  "seeded_error_caught": null
+ },
+ "usage": {
+  "input_tokens": 6408,
+  "output_tokens": 2512
+ },
+ "est_cost_usd": 0.1517
+}

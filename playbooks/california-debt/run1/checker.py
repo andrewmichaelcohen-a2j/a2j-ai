@@ -31,6 +31,8 @@ ITEMS_FILE = os.path.join(HERE, "items.json")
 SOURCE_FILES = [
     (os.path.join(ROOT, "sources", "ca-statutes-2026-11-19.md"), ""),
     (os.path.join(ROOT, "sources", "ca-statutes-effective-2027-01-01.md"), "@2027"),
+    (os.path.join(ROOT, "sources", "ca-statutes-enforcement-2026-12-01.md"), ""),
+    (os.path.join(ROOT, "sources", "ca-statutes-effective-2027-01-01-ccp585.md"), "@2027"),
     (os.path.join(ROOT, "sources", "ca-holidays-federal-2026-11-19.md"), ""),
     (os.path.join(ROOT, "sources", "reference-checks-2026-11-19.md"), ""),
     (os.path.join(ROOT, "sources", "forms", "ca-forms-2026-11-19.md"), ""),
