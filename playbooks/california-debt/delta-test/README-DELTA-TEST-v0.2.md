@@ -13,9 +13,18 @@ If an assistant already has web search, does adding this playbook item make its 
 - **Key facts come from the Checker.** Each one is a claim matched to a saved statute or court-form quote. Claims from rules that take effect January 1, 2027 are left out, and the grader is told to judge against today's rules.
 - **Current wording.** Packets use the plain-language items that passed two Checker runs (Run 3 series), including the FW-001 Rev. March 1, 2026 date.
 
+## Simplified run (Nov 30, 2026): use the guided script
+The comparison is unchanged (three baselines, one playbook answer, one blind grader chat per item). Only the mechanics are automated. Mac only.
+
+    python3 ~/Developer/a2j-ai/playbooks/california-debt/delta-test/collect.py D-05
+
+It puts each prompt on the clipboard, saves each answer you copy back, shuffles the four answers into a blind grader prompt (letters A to D, same shuffle as the KEY file), puts that on the clipboard, saves the grader's reply, and reveals the letters at the end. Saved in `delta-test/runs/<item>/`. The steps under "Per item" below describe the same flow done by hand.
+
+Start with the pilot items D-05, D-06 and D-11 only. Decide on the other 11 after reading the pilot.
+
 ## Setup (once)
 1. Models: use one model for chats P and B1 to B3 (suggested: Sonnet 5.5). Use a different model for the grader (suggested: Opus 5.5, or Fable 5.1 if it appears in your menu). Write the names on the record sheet.
-2. Web search ON for P and B1 to B3. OFF for the grader.
+2. Current Claude has no web search switch: it searches when it decides to. Use claude.ai in Chrome from the main New button, Memory off or a ghost chat. The script records whether each answer chat searched; the grader prompt tells the grader not to search. Caveat: the playbook prompt asks the assistant to check for conflicts with primary sources, so P may search more often than the baselines. Read the searched.json file for each item.
 3. Each chat is a brand-new chat.
 
 ## Per item (about 25 minutes)
