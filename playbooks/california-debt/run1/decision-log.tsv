@@ -154,3 +154,5 @@ timestamp	phase	decision	why	evidence	result
 2026-11-21T16:40:06	run1	checked D-14	Run 1 Checker pass	results/D-14.json	final label: Source-read
 2026-11-21T16:43:22	run1	checked D-06	Run 1 Checker pass	results/D-06.json	final label: Source-read
 2026-11-21T16:44:33	run1	checked D-06	Run 1 Checker pass	results/D-06.json	final label: Source-read
+2026-12-01T11:44:34	run1	checked D-04	Run 1 Checker pass	results/D-04.json	final label: Source-read
+2026-12-01T11:44:56	run1	checked D-12	Run 1 Checker pass	results/D-12.json	final label: Source-read
